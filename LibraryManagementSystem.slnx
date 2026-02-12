@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="../LibraryTests/LibraryTests.csproj" />
-  <Project Path="LibraryManagementSystem.csproj" />
+  <Project Path="../../../../../../source/2-LibraryManagementSystem_D8/LibraryManagementSystem/LibraryManagementSystem.csproj" Id="0155b127-b565-4d74-bf69-019462279330" />
+  <Project Path="../../../../../../source/2-LibraryManagementSystem_D8/LibraryTests/LibraryTests.csproj" Id="97fb4f08-3495-4a3b-b226-5a55d8b776f2" />
 </Solution>
